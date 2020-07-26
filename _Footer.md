@@ -1,0 +1,1 @@
+https://www.google.com/search?q=dango+blog+images&client=ms-opera-mobile&channel=new&espv=1&prmd=ivn&sxsrf=ALeKk03mtWx4BqFMOYKQfBEcumVTISevZg:1595795231588&source=lnms&tbm=isch&sa=X&ved=2ahUKEwin9qS_4OvqAhXRyqQKHf97CIAQ_AUoAXoECA4QAQ&biw=1280&bih=800#
